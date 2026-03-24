@@ -161,6 +161,12 @@ set_location_assignment PIN_R11 -to sdram_cas_n
 set_location_assignment PIN_T11 -to sdram_cke
 set_location_assignment PIN_T10 -to sdram_clk
 set_location_assignment PIN_R12 -to sdram_cs_n
+set_global_assignment -name VERILOG_FILE ../rtl/spi_flash/sync_signal.v
+set_global_assignment -name VERILOG_FILE ../rtl/spi_flash/flash_write_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/spi_flash/flash_se_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/spi_flash/flash_read_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/spi_flash/flash_pp_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/spi_flash/flash_ctrl.v
 set_global_assignment -name QSYS_FILE ip_core/asmi/asmi.qsys
 set_global_assignment -name VERILOG_FILE ../rtl/crc_modbus/crc16_parallel.v
 set_global_assignment -name SDC_FILE sdc/tcp_w5500.sdc

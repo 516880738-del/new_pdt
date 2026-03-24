@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <deploy
- date="2026.03.20.18:09:50"
- outputDirectory="F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/">
+ date="2026.03.24.17:01:14"
+ outputDirectory="F:/Fpga_Prj/System_Top/new_pdt/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/">
  <perimeter>
   <parameter
      name="AUTO_GENERATION_ID"
@@ -173,14 +173,14 @@
  </perimeter>
  <entity
    path=""
-   parameterizationKey="asmi:1.0:AUTO_CLKIN_CLOCK_DOMAIN=-1,AUTO_CLKIN_CLOCK_RATE=-1,AUTO_CLKIN_RESET_DOMAIN=-1,AUTO_DEVICE=EP4CE10F17C8,AUTO_DEVICE_FAMILY=Cyclone IV E,AUTO_DEVICE_SPEEDGRADE=8,AUTO_GENERATION_ID=1774001388,AUTO_UNIQUE_ID=(altera_asmi_parallel:18.1:CBX_AUTO_BLACKBOX=ALL,DATA_WIDTH=STANDARD,DEVICE_FAMILY=Cyclone IV E,ENABLE_SIM=false,EPCS_TYPE=EPCS64,FLASH_RSTPIN=FALSE,INTENDED_DEVICE_FAMILY=Cyclone IV E,PAGE_SIZE=1,PORT_BULK_ERASE=PORT_USED,PORT_DIE_ERASE=PORT_UNUSED,PORT_EN4B_ADDR=PORT_UNUSED,PORT_EX4B_ADDR=PORT_UNUSED,PORT_FAST_READ=PORT_UNUSED,PORT_ILLEGAL_ERASE=PORT_USED,PORT_ILLEGAL_WRITE=PORT_USED,PORT_RDID_OUT=PORT_USED,PORT_READ_ADDRESS=PORT_USED,PORT_READ_DUMMYCLK=PORT_UNUSED,PORT_READ_RDID=PORT_USED,PORT_READ_SID=PORT_USED,PORT_READ_STATUS=PORT_USED,PORT_SECTOR_ERASE=PORT_USED,PORT_SECTOR_PROTECT=PORT_UNUSED,PORT_SHIFT_BYTES=PORT_UNUSED,PORT_WREN=PORT_USED,PORT_WRITE=PORT_USED,USE_ASMIBLOCK=ON,USE_EAB=ON,WRITE_DUMMY_CLK=0,gui_bulk_erase=true,gui_die_erase=false,gui_ex4b_addr=false,gui_fast_read=false,gui_page_write=false,gui_read_address=true,gui_read_dummyclk=false,gui_read_rdid=true,gui_read_sid=true,gui_read_status=true,gui_sector_erase=true,gui_sector_protect=false,gui_single_write=false,gui_use_asmiblock=false,gui_use_eab=false,gui_wren=true,gui_write=true)"
+   parameterizationKey="asmi:1.0:AUTO_CLKIN_CLOCK_DOMAIN=-1,AUTO_CLKIN_CLOCK_RATE=-1,AUTO_CLKIN_RESET_DOMAIN=-1,AUTO_DEVICE=EP4CE10F17C8,AUTO_DEVICE_FAMILY=Cyclone IV E,AUTO_DEVICE_SPEEDGRADE=8,AUTO_GENERATION_ID=1774342872,AUTO_UNIQUE_ID=(altera_asmi_parallel:18.1:CBX_AUTO_BLACKBOX=ALL,DATA_WIDTH=STANDARD,DEVICE_FAMILY=Cyclone IV E,ENABLE_SIM=false,EPCS_TYPE=EPCS64,FLASH_RSTPIN=FALSE,INTENDED_DEVICE_FAMILY=Cyclone IV E,PAGE_SIZE=1,PORT_BULK_ERASE=PORT_USED,PORT_DIE_ERASE=PORT_UNUSED,PORT_EN4B_ADDR=PORT_UNUSED,PORT_EX4B_ADDR=PORT_UNUSED,PORT_FAST_READ=PORT_UNUSED,PORT_ILLEGAL_ERASE=PORT_USED,PORT_ILLEGAL_WRITE=PORT_USED,PORT_RDID_OUT=PORT_USED,PORT_READ_ADDRESS=PORT_USED,PORT_READ_DUMMYCLK=PORT_UNUSED,PORT_READ_RDID=PORT_USED,PORT_READ_SID=PORT_USED,PORT_READ_STATUS=PORT_USED,PORT_SECTOR_ERASE=PORT_USED,PORT_SECTOR_PROTECT=PORT_UNUSED,PORT_SHIFT_BYTES=PORT_UNUSED,PORT_WREN=PORT_USED,PORT_WRITE=PORT_USED,USE_ASMIBLOCK=ON,USE_EAB=ON,WRITE_DUMMY_CLK=0,gui_bulk_erase=true,gui_die_erase=false,gui_ex4b_addr=false,gui_fast_read=false,gui_page_write=false,gui_read_address=true,gui_read_dummyclk=false,gui_read_rdid=true,gui_read_sid=true,gui_read_status=true,gui_sector_erase=true,gui_sector_protect=false,gui_single_write=true,gui_use_asmiblock=false,gui_use_eab=false,gui_wren=true,gui_write=true)"
    instancePathKey="asmi"
    kind="asmi"
    version="1.0"
    name="asmi">
   <parameter name="AUTO_CLKIN_CLOCK_DOMAIN" value="-1" />
   <parameter name="AUTO_CLKIN_RESET_DOMAIN" value="-1" />
-  <parameter name="AUTO_GENERATION_ID" value="1774001388" />
+  <parameter name="AUTO_GENERATION_ID" value="1774342872" />
   <parameter name="AUTO_DEVICE" value="EP4CE10F17C8" />
   <parameter name="AUTO_DEVICE_FAMILY" value="Cyclone IV E" />
   <parameter name="AUTO_CLKIN_CLOCK_RATE" value="-1" />
@@ -188,18 +188,18 @@
   <parameter name="AUTO_DEVICE_SPEEDGRADE" value="8" />
   <generatedFiles>
    <file
-       path="F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/asmi.v"
+       path="F:/Fpga_Prj/System_Top/new_pdt/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/asmi.v"
        type="VERILOG" />
   </generatedFiles>
   <childGeneratedFiles>
    <file
-       path="F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/submodules/asmi_asmi_parallel_0.v"
+       path="F:/Fpga_Prj/System_Top/new_pdt/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/submodules/asmi_asmi_parallel_0.v"
        type="VERILOG"
        attributes="" />
   </childGeneratedFiles>
   <sourceFiles>
    <file
-       path="F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/test_tcp_w5500_v0.7.1_sim/prj/ip_core/asmi/asmi.qsys" />
+       path="F:/Fpga_Prj/System_Top/new_pdt/test_tcp_w5500_v0.7.1_sim/prj/ip_core/asmi/asmi.qsys" />
   </sourceFiles>
   <childSourceFiles>
    <file
@@ -227,7 +227,7 @@
  </entity>
  <entity
    path="submodules/"
-   parameterizationKey="altera_asmi_parallel:18.1:CBX_AUTO_BLACKBOX=ALL,DATA_WIDTH=STANDARD,DEVICE_FAMILY=Cyclone IV E,ENABLE_SIM=false,EPCS_TYPE=EPCS64,FLASH_RSTPIN=FALSE,INTENDED_DEVICE_FAMILY=Cyclone IV E,PAGE_SIZE=1,PORT_BULK_ERASE=PORT_USED,PORT_DIE_ERASE=PORT_UNUSED,PORT_EN4B_ADDR=PORT_UNUSED,PORT_EX4B_ADDR=PORT_UNUSED,PORT_FAST_READ=PORT_UNUSED,PORT_ILLEGAL_ERASE=PORT_USED,PORT_ILLEGAL_WRITE=PORT_USED,PORT_RDID_OUT=PORT_USED,PORT_READ_ADDRESS=PORT_USED,PORT_READ_DUMMYCLK=PORT_UNUSED,PORT_READ_RDID=PORT_USED,PORT_READ_SID=PORT_USED,PORT_READ_STATUS=PORT_USED,PORT_SECTOR_ERASE=PORT_USED,PORT_SECTOR_PROTECT=PORT_UNUSED,PORT_SHIFT_BYTES=PORT_UNUSED,PORT_WREN=PORT_USED,PORT_WRITE=PORT_USED,USE_ASMIBLOCK=ON,USE_EAB=ON,WRITE_DUMMY_CLK=0,gui_bulk_erase=true,gui_die_erase=false,gui_ex4b_addr=false,gui_fast_read=false,gui_page_write=false,gui_read_address=true,gui_read_dummyclk=false,gui_read_rdid=true,gui_read_sid=true,gui_read_status=true,gui_sector_erase=true,gui_sector_protect=false,gui_single_write=false,gui_use_asmiblock=false,gui_use_eab=false,gui_wren=true,gui_write=true"
+   parameterizationKey="altera_asmi_parallel:18.1:CBX_AUTO_BLACKBOX=ALL,DATA_WIDTH=STANDARD,DEVICE_FAMILY=Cyclone IV E,ENABLE_SIM=false,EPCS_TYPE=EPCS64,FLASH_RSTPIN=FALSE,INTENDED_DEVICE_FAMILY=Cyclone IV E,PAGE_SIZE=1,PORT_BULK_ERASE=PORT_USED,PORT_DIE_ERASE=PORT_UNUSED,PORT_EN4B_ADDR=PORT_UNUSED,PORT_EX4B_ADDR=PORT_UNUSED,PORT_FAST_READ=PORT_UNUSED,PORT_ILLEGAL_ERASE=PORT_USED,PORT_ILLEGAL_WRITE=PORT_USED,PORT_RDID_OUT=PORT_USED,PORT_READ_ADDRESS=PORT_USED,PORT_READ_DUMMYCLK=PORT_UNUSED,PORT_READ_RDID=PORT_USED,PORT_READ_SID=PORT_USED,PORT_READ_STATUS=PORT_USED,PORT_SECTOR_ERASE=PORT_USED,PORT_SECTOR_PROTECT=PORT_UNUSED,PORT_SHIFT_BYTES=PORT_UNUSED,PORT_WREN=PORT_USED,PORT_WRITE=PORT_USED,USE_ASMIBLOCK=ON,USE_EAB=ON,WRITE_DUMMY_CLK=0,gui_bulk_erase=true,gui_die_erase=false,gui_ex4b_addr=false,gui_fast_read=false,gui_page_write=false,gui_read_address=true,gui_read_dummyclk=false,gui_read_rdid=true,gui_read_sid=true,gui_read_status=true,gui_sector_erase=true,gui_sector_protect=false,gui_single_write=true,gui_use_asmiblock=false,gui_use_eab=false,gui_wren=true,gui_write=true"
    instancePathKey="asmi:.:asmi_parallel_0"
    kind="altera_asmi_parallel"
    version="18.1"
@@ -254,7 +254,7 @@
   <parameter name="WRITE_DUMMY_CLK" value="0" />
   <parameter name="CBX_AUTO_BLACKBOX" value="ALL" />
   <parameter name="gui_read_dummyclk" value="false" />
-  <parameter name="gui_single_write" value="false" />
+  <parameter name="gui_single_write" value="true" />
   <parameter name="gui_die_erase" value="false" />
   <parameter name="gui_ex4b_addr" value="false" />
   <parameter name="gui_use_eab" value="false" />
@@ -280,7 +280,7 @@
   <parameter name="USE_ASMIBLOCK" value="ON" />
   <generatedFiles>
    <file
-       path="F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/submodules/asmi_asmi_parallel_0.v"
+       path="F:/Fpga_Prj/System_Top/new_pdt/test_tcp_w5500_v0.7.1_sim/prj/db/ip/asmi/submodules/asmi_asmi_parallel_0.v"
        type="VERILOG"
        attributes="" />
   </generatedFiles>

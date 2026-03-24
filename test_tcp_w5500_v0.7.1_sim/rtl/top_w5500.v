@@ -585,6 +585,48 @@ sdram_data_to_fifo sdram_data_to_fifo_inst
 	// 	.write         ( )          //         write.write
 	// );
 
+//**********************************************flash读写控制模块****************************************************** //
 
+
+//*****************************************全桥*******************************
+//全桥flash读写  full_bridge
+flash_ctrl u_full_flash_ctrl
+(
+  .i_sys_clk              (sys_pll_50M     )  ,  
+  .i_sys_rst_n            (rst_clk_50M           )  ,
+  .i_gmii_rx_clk          (gmii_rx_clk     ) ,  //fifo读时钟
+  ////flash写入信号
+  .i_flash_sector_earse   (flash_sector_earse)    , //暂时没用
+  //
+  //packet_decode模块的接口
+  .i_flash_page_write_all (full_flash_page_write_all),
+  .i_flash_page_write_0  (full_flash_page_write_0   )  ,   //flash页写信号 通道0
+  .i_flash_page_write_1  (full_flash_page_write_1   )  ,   //flash页写信号 通道1
+  .i_flash_page_write_2  (full_flash_page_write_2   )  ,   //flash页写信号 通道2
+  .i_flash_page_write_3  (full_flash_page_write_3   )  ,   //flash页写信号 通道3
+  //需要擦除和写入，读取的地址
+  // .i_sector_addr     (   sector_addr),
+    .i_sector_addr     (  24'h3F_00_00),  //4KB擦除  实际只用到了256 Byte  ,后续如果存储不够的话，可以优化逻辑，但是每次读出出来的数据要增加fpga的内部ram来缓存
+  //写入数据 跟随写入使能信号变化
+  .i_flash_write_data     (full_flash_write_data  )    ,
+  //读信号和读数据
+  //开始读取数据的使能信号
+  .i_flash_read           (full_flash_read        )  , //开始读取spi_flash的数据
+
+  //************************************************************
+  //packet_code模块的接口
+  //读取完成后，发送flash数据      //读完完成后，通知网口发射
+  .o_flash_data_emit_en    (full_flash_data_emit_en   ) ,
+    //网口读取信号 
+  .i_flash_fifo_read_en  (full_flash_fifo_read_en   ) , //全桥的读取使能
+  .o_flash_fifo_data     (full_flash_fifo_data      ) , //全桥的读取数据
+    //写入完成后，给上位机应答
+  .o_flash_write_done     (full_flash_write_done ) ,
+  //spi_flash接口
+  .i_flash_miso           (flash_miso  ) ,   //读出
+  .o_flash_sck            (full_flash_sck   ) ,   //串行
+  .o_flash_cs_n           (full_flash_cs_n  ) ,   //片选
+  .o_flash_mosi           (full_flash_mosi  )     //主输出
+);
 
 endmodule

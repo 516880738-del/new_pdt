@@ -1,5 +1,5 @@
 Flow report for tcp_w5500
-Fri Mar 20 18:10:03 2026
+Tue Mar 24 17:01:22 2026
 Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Standard Edition
 
 
@@ -40,7 +40,7 @@ refer to the applicable agreement for further details.
 +--------------------------------------------------------------------------------------+
 ; Flow Summary                                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Flow Status                        ; Successful - Fri Mar 20 18:10:03 2026           ;
+; Flow Status                        ; Flow Failed - Tue Mar 24 17:01:22 2026          ;
 ; Quartus Prime Version              ; 18.1.0 Build 625 09/12/2018 SJ Standard Edition ;
 ; Revision Name                      ; tcp_w5500                                       ;
 ; Top-level Entity Name              ; top_w5500                                       ;
@@ -64,7 +64,7 @@ refer to the applicable agreement for further details.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 03/20/2026 18:09:28 ;
+; Start date & time ; 03/24/2026 17:00:52 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; tcp_w5500           ;
 +-------------------+---------------------+
@@ -75,7 +75,7 @@ refer to the applicable agreement for further details.
 +--------------------------------------+----------------------------------------------+---------------+-------------+----------------+
 ; Assignment Name                      ; Value                                        ; Default Value ; Entity Name ; Section Id     ;
 +--------------------------------------+----------------------------------------------+---------------+-------------+----------------+
-; COMPILER_SIGNATURE_ID                ; 145253504781228.177400136801452              ; --            ; --          ; --             ;
+; COMPILER_SIGNATURE_ID                ; 145253504781228.177434285218024              ; --            ; --          ; --             ;
 ; EDA_DESIGN_INSTANCE_NAME             ; NA                                           ; --            ; --          ; tb_top_tcp     ;
 ; EDA_NATIVELINK_SIMULATION_TEST_BENCH ; tb_top_tcp                                   ; --            ; --          ; eda_simulation ;
 ; EDA_OUTPUT_DATA_FORMAT               ; Verilog Hdl                                  ; --            ; --          ; eda_simulation ;
@@ -115,8 +115,8 @@ refer to the applicable agreement for further details.
 +------------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Module Name            ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +------------------------+--------------+-------------------------+---------------------+------------------------------------+
-; Analysis & Elaboration ; 00:00:39     ; 1.0                     ; 4795 MB             ; 00:00:39                           ;
-; Total                  ; 00:00:39     ; --                      ; --                  ; 00:00:39                           ;
+; Analysis & Elaboration ; 00:00:33     ; 1.0                     ; 4783 MB             ; 00:00:37                           ;
+; Total                  ; 00:00:33     ; --                      ; --                  ; 00:00:37                           ;
 +------------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 
