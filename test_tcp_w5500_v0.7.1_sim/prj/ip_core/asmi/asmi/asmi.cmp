@@ -1,0 +1,27 @@
+	component asmi is
+		port (
+			addr          : in  std_logic_vector(23 downto 0) := (others => 'X'); -- addr
+			bulk_erase    : in  std_logic                     := 'X';             -- bulk_erase
+			busy          : out std_logic;                                        -- busy
+			clkin         : in  std_logic                     := 'X';             -- clk
+			data_valid    : out std_logic;                                        -- data_valid
+			datain        : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- datain
+			dataout       : out std_logic_vector(7 downto 0);                     -- dataout
+			epcs_id       : out std_logic_vector(7 downto 0);                     -- epcs_id
+			illegal_erase : out std_logic;                                        -- illegal_erase
+			illegal_write : out std_logic;                                        -- illegal_write
+			rden          : in  std_logic                     := 'X';             -- rden
+			rdid_out      : out std_logic_vector(7 downto 0);                     -- rdid_out
+			read          : in  std_logic                     := 'X';             -- read
+			read_address  : out std_logic_vector(23 downto 0);                    -- read_address
+			read_rdid     : in  std_logic                     := 'X';             -- read_rdid
+			read_sid      : in  std_logic                     := 'X';             -- read_sid
+			read_status   : in  std_logic                     := 'X';             -- read_status
+			reset         : in  std_logic                     := 'X';             -- reset
+			sector_erase  : in  std_logic                     := 'X';             -- sector_erase
+			status_out    : out std_logic_vector(7 downto 0);                     -- status_out
+			wren          : in  std_logic                     := 'X';             -- wren
+			write         : in  std_logic                     := 'X'              -- write
+		);
+	end component asmi;
+

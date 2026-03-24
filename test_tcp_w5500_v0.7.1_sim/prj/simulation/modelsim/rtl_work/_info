@@ -1,0 +1,606 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/simulation/modelsim
+vcrc16_calculate
+!s110 1770274014
+!i10b 1
+!s100 lHe9[7EGB1Q4[643<@0B82
+IA3W^@VNO4g^1QZeFDYMeA1
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1719380719
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/crc_modbus/crc16_parallel.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/crc_modbus/crc16_parallel.v
+L0 1
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1770274014.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/crc_modbus/crc16_parallel.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/crc_modbus|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/crc_modbus/crc16_parallel.v|
+!i113 1
+Z3 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/crc_modbus
+Z4 tCvgOpt 0
+vfifo_ctrl
+Z5 !s110 1770274018
+!i10b 1
+!s100 fe^h^ac4C4=jBz:=oK1]X1
+IG:9F5;IVZN9;:m8cHz2oS2
+R1
+R0
+w1770082341
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/fifo_ctrl.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/fifo_ctrl.v
+Z6 L0 20
+R2
+r1
+!s85 0
+31
+Z7 !s108 1770274017.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/fifo_ctrl.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/fifo_ctrl.v|
+!i113 1
+R3
+Z8 !s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram
+R4
+vfifo_data
+Z9 !s110 1770274019
+!i10b 1
+!s100 i2Je:XCg=ZOG4@_J4Z8]j0
+I3a[h3_2aRg08>`4l`Q3ij2
+R1
+R0
+w1768960909
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/fifo_data.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/fifo_data.v
+Z10 L0 39
+R2
+r1
+!s85 0
+31
+Z11 !s108 1770274019.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/fifo_data.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/fifo_data.v|
+!i113 1
+R3
+Z12 !s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data
+R4
+vinternal_rst
+R5
+!i10b 1
+!s100 Ol_@>CLVd<6PHfSBkOP2e1
+I_f`fan1oBKiRmjh]5B?gD2
+R1
+R0
+Z13 w1767667116
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/internal_rst.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/internal_rst.v
+L0 2
+R2
+r1
+!s85 0
+31
+Z14 !s108 1770274018.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/internal_rst.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/internal_rst.v|
+!i113 1
+R3
+Z15 !s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl
+R4
+vpll
+R9
+!i10b 1
+!s100 J64=mOEdlC3<H@RDPb5JC0
+I^WbCP3D4];Ql7JBIHFRj`0
+R1
+R0
+w1770173359
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/pll.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/pll.v
+R10
+R2
+r1
+!s85 0
+31
+R11
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/pll.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/pll.v|
+!i113 1
+R3
+!s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core
+R4
+vpll_altpll
+Z16 !s110 1770274020
+!i10b 1
+!s100 X8Tg]]O0M`a3BbaFU`NfA1
+IfaN8C[LMT_0g>5ZT7<HBa3
+R1
+R0
+R13
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/db/pll_altpll.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/db/pll_altpll.v
+L0 29
+R2
+r1
+!s85 0
+31
+Z17 !s108 1770274020.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/db/pll_altpll.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/db|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/db/pll_altpll.v|
+!i113 1
+R3
+!s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/db
+R4
+vram_data_to_sdram
+Z18 !s110 1770274016
+!i10b 1
+!s100 eQgPEOVMX@Td9eheUIR=A3
+IEogk=WTB:<?SD`UWz@]Eh0
+R1
+R0
+w1770165621
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/ram_data_to_sdram.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/ram_data_to_sdram.v
+L0 24
+R2
+r1
+!s85 0
+31
+Z19 !s108 1770274015.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/ram_data_to_sdram.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/ram_data_to_sdram.v|
+!i113 1
+R3
+Z20 !s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688
+R4
+vram_module
+Z21 !s110 1770274015
+!i10b 1
+!s100 M54H@n?m4hO`466_7eobM0
+I_QDCJoc0KKgTFZQf:VJnm3
+R1
+R0
+w1769761432
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/ram_module/ram_module.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/ram_module/ram_module.v
+L0 1
+R2
+r1
+!s85 0
+31
+R19
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/ram_module/ram_module.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/ram_module|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/ram_module/ram_module.v|
+!i113 1
+R3
+!s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/ram_module
+R4
+vsample_ram
+R9
+!i10b 1
+!s100 ?9zkL?>F`o@ALbD[bo2R20
+IG0>G6GoTjIVhIMz7W34E10
+R1
+R0
+w1770025781
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sample_ram/sample_ram.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sample_ram/sample_ram.v
+R10
+R2
+r1
+!s85 0
+31
+R11
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sample_ram/sample_ram.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sample_ram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sample_ram/sample_ram.v|
+!i113 1
+R3
+!s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sample_ram
+R4
+vsdram_a_ref
+Z22 !s110 1770274017
+!i10b 1
+!s100 ch]7WGW[T_[S1D@^mzK3e0
+IOce9II8j?mcXT6GcWLISk1
+R1
+R0
+w1767605102
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_a_ref.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_a_ref.v
+R6
+R2
+r1
+!s85 0
+31
+R7
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_a_ref.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_a_ref.v|
+!i113 1
+R3
+R8
+R4
+vsdram_arbit
+R22
+!i10b 1
+!s100 R97OVGB3e<;fH6_5Jnc0A0
+Ibn`P`YVUgBW@MDMcAVhYz2
+R1
+R0
+w1767576428
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_arbit.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_arbit.v
+R6
+R2
+r1
+!s85 0
+31
+R7
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_arbit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_arbit.v|
+!i113 1
+R3
+R8
+R4
+vsdram_ctrl
+R22
+!i10b 1
+!s100 k0[WKa^7hMcGHRdX1IYDd1
+IE>zW<akQi:9m4SY_fgl_L3
+R1
+R0
+w1769395464
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_ctrl.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_ctrl.v
+R6
+R2
+r1
+!s85 0
+31
+R7
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_ctrl.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_ctrl.v|
+!i113 1
+R3
+R8
+R4
+vsdram_data_to_fifo
+R21
+!i10b 1
+!s100 Hm_Yb`zDVoR;nDD:9Qb`13
+I=9e?JJRRo8`l<GHJaH_O73
+R1
+R0
+w1770165666
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/sdram_data_to_fifo.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/sdram_data_to_fifo.v
+L0 19
+R2
+r1
+!s85 0
+31
+R19
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/sdram_data_to_fifo.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/sdram_data_to_fifo.v|
+!i113 1
+R3
+Z23 !s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl
+R4
+vsdram_init
+R22
+!i10b 1
+!s100 jP`G=iz`5XN6=?mZGVj8L1
+ISXNM8C=VQ0HVKabX7QH8f1
+R1
+R0
+w1768976651
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_init.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_init.v
+R6
+R2
+r1
+!s85 0
+31
+R7
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_init.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_init.v|
+!i113 1
+R3
+R8
+R4
+vsdram_model_plus
+R16
+!i10b 1
+!s100 Q=9=k^KQZzYX]MAPNSL3D2
+IZU:L;]SeJ[MARENALJd582
+R1
+R0
+w1640252100
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/../sim/sdram_model_plus.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/../sim/sdram_model_plus.v
+L0 56
+R2
+r1
+!s85 0
+31
+R17
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/../sim/sdram_model_plus.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/../sim|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/../sim/sdram_model_plus.v|
+!i113 1
+R3
+Z24 !s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/../sim
+R4
+vsdram_read
+R18
+!i10b 1
+!s100 Y`Ha@AEMkY0GS8J?VJTzV2
+IWdlFG^QI:7lkCE[RV6IHD2
+R1
+R0
+w1769421457
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_read.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_read.v
+R6
+R2
+r1
+!s85 0
+31
+Z25 !s108 1770274016.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_read.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_read.v|
+!i113 1
+R3
+R8
+R4
+vsdram_top
+R18
+!i10b 1
+!s100 3P1lF?f54K4GVVYFllU0M2
+Iz?;@2W`McRD?[jSBB8^hW2
+R1
+R0
+w1769395523
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_top.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_top.v
+R6
+R2
+r1
+!s85 0
+31
+R25
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_top.v|
+!i113 1
+R3
+R8
+R4
+vsdram_write
+R18
+!i10b 1
+!s100 8;4c9N>X::=KFa9RV98Hj1
+IaMgm0UQ5OZ7NNdEbCCQC]1
+R1
+R0
+w1768985088
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_write.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_write.v
+R6
+R2
+r1
+!s85 0
+31
+R25
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_write.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/sdram/sdram_write.v|
+!i113 1
+R3
+R8
+R4
+vspi_send_fifo
+R16
+!i10b 1
+!s100 d;5YDk9^:<Hgbc3_PUbKn2
+IIEc]E8N2E=C8=6`g09L3Y0
+R1
+R0
+w1769418753
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/spi_send_fifo.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/spi_send_fifo.v
+R10
+R2
+r1
+!s85 0
+31
+R11
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/spi_send_fifo.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/ip_core/sdram_fifo_data/spi_send_fifo.v|
+!i113 1
+R3
+R12
+R4
+vtb_top_tcp
+Z26 !s110 1770279502
+!i10b 1
+!s100 L7:F;7ZYS:k8UD[IXF:Xd0
+IRSN1R7eI`EQ3QZa2TgXDk0
+R1
+R0
+w1770174336
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/sim/tb_top_tcp.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/sim/tb_top_tcp.v
+L0 3
+R2
+r1
+!s85 0
+31
+Z27 !s108 1770279502.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/sim/tb_top_tcp.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/prj/../sim|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/sim/tb_top_tcp.v|
+!i113 1
+R3
+R24
+R4
+vtop_w5500
+R26
+!i10b 1
+!s100 K;oRz@O3VG[TnU5:a?MaG1
+IRcGX5h:98zdz0[_@:]h`V0
+R1
+R0
+w1770279437
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/top_w5500.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/top_w5500.v
+Z28 L0 22
+R2
+r1
+!s85 0
+31
+R27
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/top_w5500.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/top_w5500.v|
+!i113 1
+R3
+R15
+R4
+vtrig_sample_ctrl
+R21
+!i10b 1
+!s100 aWooh0[h5SRaTl^<_^b4:2
+I_C>Veii?nMUN71]Bbia7[3
+R1
+R0
+w1770027131
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_ctrl.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_ctrl.v
+R28
+R2
+r1
+!s85 0
+31
+R19
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_ctrl.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_ctrl.v|
+!i113 1
+R3
+R20
+R4
+vtrig_sample_module
+R21
+!i10b 1
+!s100 3d5AHlA:`z2V0:DT?VReY2
+IjMB20[NBK:KMU`8aC@gPM3
+R1
+R0
+w1770022121
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_module.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_module.v
+R6
+R2
+r1
+!s85 0
+31
+R19
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_module.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/AD7688/trig_sample_module.v|
+!i113 1
+R3
+R20
+R4
+vW5500_control
+R5
+!i10b 1
+!s100 ZT;>WO?hQzl>:X5:1dRU40
+Iag0@RE1GODPW85QImG`WX1
+R1
+R0
+w1770255599
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_control.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_control.v
+L0 27
+R2
+r1
+!s85 0
+31
+R14
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_control.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_control.v|
+!i113 1
+R3
+R23
+R4
+n@w5500_control
+vw5500_rx_decoder
+R26
+!i10b 1
+!s100 `h9=Wk4HRNK[b48XBfIef0
+I`l_6mAh:QN?eJnKiBH=b92
+R1
+R0
+w1770279476
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_rx_decoder.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_rx_decoder.v
+Z29 L0 12
+R2
+r1
+!s85 0
+31
+R27
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_rx_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_rx_decoder.v|
+!i113 1
+R3
+Z30 !s92 -vlog01compat -work work +incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet
+R4
+vW5500_SPI
+R5
+!i10b 1
+!s100 ``Qb]bf:l0MNHmSbzK50j2
+II9OF5lITkWmUO1]R^XAdh0
+R1
+R0
+w1770259578
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_SPI.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_SPI.v
+L0 21
+R2
+r1
+!s85 0
+31
+R14
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_SPI.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_ctrl/W5500_SPI.v|
+!i113 1
+R3
+R23
+R4
+n@w5500_@s@p@i
+vw5500_tx_encoder
+!s110 1770279503
+!i10b 1
+!s100 F`_de7MQOH:V@T:OFLD]M0
+IJB9]ZBNAYLS<WZYXfFS3X3
+R1
+R0
+w1770276245
+8F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_tx_encoder.v
+FF:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_tx_encoder.v
+R29
+R2
+r1
+!s85 0
+31
+!s108 1770279503.000000
+!s107 F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_tx_encoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet|F:/Fpga_Prj/Module/Eth/tcp_test/cursor_ai/sim/tcp_w5500_v0.2_sim/rtl/w5500_packet/w5500_tx_encoder.v|
+!i113 1
+R3
+R30
+R4

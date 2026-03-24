@@ -1,0 +1,6 @@
+set tool_name "ModelSim-Altera (Verilog)"
+set corner_file_list {
+    {{"Slow -8 1.2V 85 Model"} {tcp_w5500_8_1200mv_85c_slow.vo tcp_w5500_8_1200mv_85c_v_slow.sdo}}
+    {{"Slow -8 1.2V 0 Model"} {tcp_w5500_8_1200mv_0c_slow.vo tcp_w5500_8_1200mv_0c_v_slow.sdo}}
+    {{"Fast -M 1.2V 0 Model"} {tcp_w5500_min_1200mv_0c_fast.vo tcp_w5500_min_1200mv_0c_v_fast.sdo}}
+}

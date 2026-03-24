@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Mar 20 16:36:49 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Standard Edition
+Revision Name : tcp_w5500
+Top-level Entity Name : top_w5500
+Family : Cyclone IV E
+Device : EP4CE10F17C8
+Timing Models : Final
+Total logic elements : 4,001 / 10,320 ( 39 % )
+    Total combinational functions : 3,781 / 10,320 ( 37 % )
+    Dedicated logic registers : 1,787 / 10,320 ( 17 % )
+Total registers : 1787
+Total pins : 47 / 180 ( 26 % )
+Total virtual pins : 0
+Total memory bits : 294,912 / 423,936 ( 70 % )
+Embedded Multiplier 9-bit elements : 0 / 46 ( 0 % )
+Total PLLs : 1 / 2 ( 50 % )

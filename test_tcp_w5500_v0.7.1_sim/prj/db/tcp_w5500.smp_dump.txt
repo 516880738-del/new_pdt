@@ -1,0 +1,100 @@
+
+State Machine - |top_w5500|sdram_data_to_fifo:sdram_data_to_fifo_inst|state_reg
+Name state_reg.ALL_SEND_OVER state_reg.UPDATE_ROW_ADDR_REG state_reg.WAIT_SEND_DONE_4 state_reg.SEND_FIFO_DATA_4 state_reg.RD8_SDRAM_TO_FIFO state_reg.RD7_SDRAM_TO_FIFO state_reg.SEL_CHANNEL_4 state_reg.WAIT_SEND_DONE_3 state_reg.SEND_FIFO_DATA_3 state_reg.RD6_SDRAM_TO_FIFO state_reg.RD5_SDRAM_TO_FIFO state_reg.SEL_CHANNEL_3 state_reg.WAIT_SEND_DONE_2 state_reg.SEND_FIFO_DATA_2 state_reg.RD4_SDRAM_TO_FIFO state_reg.RD3_SDRAM_TO_FIFO state_reg.SEL_CHANNEL_2 state_reg.WAIT_SEND_DONE_1 state_reg.SEND_FIFO_DATA_1 state_reg.RD2_SDRAM_TO_FIFO state_reg.RD1_SDRAM_TO_FIFO state_reg.SEL_CHANNEL_1 state_reg.IDLE 
+state_reg.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state_reg.SEL_CHANNEL_1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state_reg.RD1_SDRAM_TO_FIFO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state_reg.RD2_SDRAM_TO_FIFO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state_reg.SEND_FIFO_DATA_1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state_reg.WAIT_SEND_DONE_1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state_reg.SEL_CHANNEL_2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state_reg.RD3_SDRAM_TO_FIFO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state_reg.RD4_SDRAM_TO_FIFO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state_reg.SEND_FIFO_DATA_2 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state_reg.WAIT_SEND_DONE_2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state_reg.SEL_CHANNEL_3 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.RD5_SDRAM_TO_FIFO 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.RD6_SDRAM_TO_FIFO 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.SEND_FIFO_DATA_3 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.WAIT_SEND_DONE_3 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.SEL_CHANNEL_4 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.RD7_SDRAM_TO_FIFO 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.RD8_SDRAM_TO_FIFO 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.SEND_FIFO_DATA_4 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.WAIT_SEND_DONE_4 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.UPDATE_ROW_ADDR_REG 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state_reg.ALL_SEND_OVER 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |top_w5500|ram_data_to_sdram:u_ram_data_to_sdram|state
+Name state.all_write_done state.write_done state.ram_8_to_sdram state.ram_7_to_sdram state.ram_6_to_sdram state.ram_5_to_sdram state.ram_4_to_sdram state.ram_3_to_sdram state.ram_2_to_sdram state.ram_1_to_sdram state.wait_to_burst state.update_trig_addr state.idle 
+state.idle 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.update_trig_addr 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.wait_to_burst 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.ram_1_to_sdram 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.ram_2_to_sdram 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.ram_3_to_sdram 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.ram_4_to_sdram 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.ram_5_to_sdram 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.ram_6_to_sdram 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.ram_7_to_sdram 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.ram_8_to_sdram 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.write_done 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.all_write_done 1 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |top_w5500|trig_sample_module:u_trig_sample_module|trig_sample_ctrl:trig_sample_ctrl_inst|state
+Name state.sample_over state.sampling state.wait_to_trig state.Idle 
+state.Idle 0 0 0 0 
+state.wait_to_trig 0 0 1 1 
+state.sampling 0 1 0 1 
+state.sample_over 1 0 0 1 
+
+State Machine - |top_w5500|sdram_top:sdram_top_inst|sdram_ctrl:sdram_ctrl_inst|sdram_read:sdram_read_inst|read_state
+Name read_state.RD_PRE read_state.RD_TRP read_state.RD_DATA read_state.RD_CL read_state.RD_TRCD read_state.RD_READ read_state.RD_ACTIVE read_state.RD_IDLE read_state.RD_END 
+read_state.RD_IDLE 0 0 0 0 0 0 0 0 0 
+read_state.RD_ACTIVE 0 0 0 0 0 0 1 1 0 
+read_state.RD_READ 0 0 0 0 0 1 0 1 0 
+read_state.RD_TRCD 0 0 0 0 1 0 0 1 0 
+read_state.RD_CL 0 0 0 1 0 0 0 1 0 
+read_state.RD_DATA 0 0 1 0 0 0 0 1 0 
+read_state.RD_TRP 0 1 0 0 0 0 0 1 0 
+read_state.RD_PRE 1 0 0 0 0 0 0 1 0 
+read_state.RD_END 0 0 0 0 0 0 0 1 1 
+
+State Machine - |top_w5500|sdram_top:sdram_top_inst|sdram_ctrl:sdram_ctrl_inst|sdram_write:sdram_write_inst|write_state
+Name write_state.WR_TRP write_state.WR_END write_state.WR_PRE write_state.WR_DATA write_state.WR_TRCD write_state.WR_WRITE write_state.WR_ACTIVE write_state.WR_IDLE 
+write_state.WR_IDLE 0 0 0 0 0 0 0 0 
+write_state.WR_ACTIVE 0 0 0 0 0 0 1 1 
+write_state.WR_WRITE 0 0 0 0 0 1 0 1 
+write_state.WR_TRCD 0 0 0 0 1 0 0 1 
+write_state.WR_DATA 0 0 0 1 0 0 0 1 
+write_state.WR_PRE 0 0 1 0 0 0 0 1 
+write_state.WR_END 0 1 0 0 0 0 0 1 
+write_state.WR_TRP 1 0 0 0 0 0 0 1 
+
+State Machine - |top_w5500|sdram_top:sdram_top_inst|sdram_ctrl:sdram_ctrl_inst|sdram_a_ref:sdram_a_ref_inst|aref_state
+Name aref_state.AREF_END aref_state.AREF_TRF aref_state.AREF_TRP aref_state.AUTO_REF aref_state.AREF_PCHA aref_state.AREF_IDLE 
+aref_state.AREF_IDLE 0 0 0 0 0 0 
+aref_state.AREF_PCHA 0 0 0 0 1 1 
+aref_state.AUTO_REF 0 0 0 1 0 1 
+aref_state.AREF_TRP 0 0 1 0 0 1 
+aref_state.AREF_TRF 0 1 0 0 0 1 
+aref_state.AREF_END 1 0 0 0 0 1 
+
+State Machine - |top_w5500|sdram_top:sdram_top_inst|sdram_ctrl:sdram_ctrl_inst|sdram_arbit:sdram_arbit_inst|state
+Name state.READ state.WRITE state.AREF state.ARBIT state.IDLE 
+state.IDLE 0 0 0 0 0 
+state.ARBIT 0 0 0 1 1 
+state.AREF 0 0 1 0 1 
+state.WRITE 0 1 0 0 1 
+state.READ 1 0 0 0 1 
+
+State Machine - |top_w5500|sdram_top:sdram_top_inst|sdram_ctrl:sdram_ctrl_inst|sdram_init:sdram_init_inst|init_state
+Name init_state.INIT_TMRD init_state.INIT_END init_state.INIT_MRS init_state.INIT_TRF init_state.INIT_TRP init_state.INIT_AR init_state.INIT_PRE init_state.INIT_IDLE 
+init_state.INIT_IDLE 0 0 0 0 0 0 0 0 
+init_state.INIT_PRE 0 0 0 0 0 0 1 1 
+init_state.INIT_AR 0 0 0 0 0 1 0 1 
+init_state.INIT_TRP 0 0 0 0 1 0 0 1 
+init_state.INIT_TRF 0 0 0 1 0 0 0 1 
+init_state.INIT_MRS 0 0 1 0 0 0 0 1 
+init_state.INIT_END 0 1 0 0 0 0 0 1 
+init_state.INIT_TMRD 1 0 0 0 0 0 0 1 

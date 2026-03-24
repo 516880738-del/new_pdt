@@ -1,0 +1,28 @@
+# # File gsaved with Nlview version 6.3.8  2013-12-19 bk=1.2992 VDI=34 GEI=35
+# 
+preplace inst asmi.asmi_parallel_0 -pg 1 -lvl 1 -y 30
+preplace inst asmi -pg 1 -lvl 1 -y 40 -regy -20
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.read,(SLAVE)asmi_parallel_0.read) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.epcs_id,(SLAVE)asmi_parallel_0.epcs_id) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.read_status,(SLAVE)asmi.read_status) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.dataout,(SLAVE)asmi_parallel_0.dataout) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.bulk_erase,(SLAVE)asmi_parallel_0.bulk_erase) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.sector_erase,(SLAVE)asmi_parallel_0.sector_erase) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.datain,(SLAVE)asmi.datain) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.read_rdid,(SLAVE)asmi_parallel_0.read_rdid) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.rdid_out,(SLAVE)asmi.rdid_out) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.illegal_erase,(SLAVE)asmi.illegal_erase) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.busy,(SLAVE)asmi.busy) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.wren,(SLAVE)asmi_parallel_0.wren) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.reset,(SLAVE)asmi.reset) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.data_valid,(SLAVE)asmi_parallel_0.data_valid) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.status_out,(SLAVE)asmi_parallel_0.status_out) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.rden,(SLAVE)asmi.rden) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.illegal_write,(SLAVE)asmi.illegal_write) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.addr,(SLAVE)asmi_parallel_0.addr) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.write,(SLAVE)asmi.write) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi_parallel_0.read_address,(SLAVE)asmi.read_address) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.clkin,(SLAVE)asmi_parallel_0.clkin) 1 0 1 NJ
+preplace netloc EXPORT<net_container>asmi</net_container>(SLAVE)asmi.read_sid,(SLAVE)asmi_parallel_0.read_sid) 1 0 1 NJ
+levelinfo -pg 1 0 90 270
+levelinfo -hier asmi 100 130 260

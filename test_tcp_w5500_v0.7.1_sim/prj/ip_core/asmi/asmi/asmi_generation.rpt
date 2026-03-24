@@ -1,0 +1,29 @@
+Info: Starting: Create block symbol file (.bsf)
+Info: qsys-generate F:\Fpga_Prj\Module\Eth\tcp_test\cursor_ai\sim\test_tcp_w5500_v0.7.1_sim\prj\ip_core\asmi\asmi.qsys --block-symbol-file --output-directory=F:\Fpga_Prj\Module\Eth\tcp_test\cursor_ai\sim\test_tcp_w5500_v0.7.1_sim\prj\ip_core\asmi\asmi --family="Cyclone IV E" --part=EP4CE10F17C8
+Progress: Loading asmi/asmi.qsys
+Progress: Reading input file
+Progress: Adding asmi_parallel_0 [altera_asmi_parallel 18.1]
+Progress: Parameterizing module asmi_parallel_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: qsys-generate succeeded.
+Info: Finished: Create block symbol file (.bsf)
+Info: 
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate F:\Fpga_Prj\Module\Eth\tcp_test\cursor_ai\sim\test_tcp_w5500_v0.7.1_sim\prj\ip_core\asmi\asmi.qsys --synthesis=VERILOG --output-directory=F:\Fpga_Prj\Module\Eth\tcp_test\cursor_ai\sim\test_tcp_w5500_v0.7.1_sim\prj\ip_core\asmi\asmi\synthesis --family="Cyclone IV E" --part=EP4CE10F17C8
+Progress: Loading asmi/asmi.qsys
+Progress: Reading input file
+Progress: Adding asmi_parallel_0 [altera_asmi_parallel 18.1]
+Progress: Parameterizing module asmi_parallel_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: asmi: Generating asmi "asmi" for QUARTUS_SYNTH
+Info: asmi_parallel_0: generating top-level entity asmi_asmi_parallel_0
+Info: asmi_parallel_0: "asmi" instantiated altera_asmi_parallel "asmi_parallel_0"
+Info: asmi: Done "asmi" with 2 modules, 2 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis
